@@ -1,0 +1,6 @@
+Summary Report
+=================
+Filename: text.txt
+Line Count (excluding comments): 3
+Word Count (excluding comments): 14
+------------------
